@@ -1,0 +1,16 @@
+{
+    "name": "hello-world-jsx",
+    "version": "1.0.0",
+    "description": "Hello World JSX",
+    "main": "script.js",
+    "scripts": {
+        "start": "serve .",
+        "dev": "serve ."
+    },
+    "keywords": ["jsx", "react", "javascript"],
+    "author": "Thomas Saaby Noer",
+    "license": "MIT",
+    "devDependencies": {
+        "serve": "^14.2.1"
+    }
+}
